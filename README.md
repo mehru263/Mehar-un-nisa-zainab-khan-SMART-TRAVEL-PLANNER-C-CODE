@@ -1,0 +1,2 @@
+# Mehar-un-nisa-zainab-khan-SMART-TRAVEL-PLANNER-C-CODE
+THIS IS OUR SMART TRAVEL PLANNER C++ CODE (MODULE 2 )of our project 
