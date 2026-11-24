@@ -149,13 +149,13 @@ int TransportCost(int destination, int travellers)
     int rate = 0;
 
     if (destination == 1)
-        rate = 2000;
-    else if (destination == 2)
-        rate = 8000;
-    else if (destination == 3)
         rate = 4000;
+    else if (destination == 2)
+        rate = 15000;
+    else if (destination == 3)
+        rate = 6000;
     else
-        rate = 5000;
+        rate = 8000;
 
     return travellers * rate;
 }
